@@ -1,37 +1,37 @@
 # NoteBuddy for Android & Tablets
 
-**NoteBuddy** is a smooth, adaptive 144Hz note-taking & PDF study studio built for Android tablets and optimized for **Huawei M-Pencil** — featuring 1:1 pointer-locked ink, Ballpoint Pen & shaded Graphite Pencil, adaptive 144Hz battery saver, Low-RAM canvas engine, Smart Note Resume, and instant built-in OTA updates.
+**NoteBuddy** is a smooth, lite-engine 144Hz note-taking & PDF study studio built for Android tablets and optimized for **Samsung Galaxy Tab S Pen** and **Huawei M-Pencil** — featuring 5× lower canvas RAM, Viewport-Clipped 400% HiDPI Zoom, restored SoftPaint Pen, rapid live ink tracking, Smart Note Resume, and instant built-in OTA updates.
 
-> **Direct Download:** [**Download Latest Release (NoteBuddy v1.7.4 APK)**](https://github.com/mostyyy32/NoteBuddy-Android/releases/latest)
+> **Direct Download:** [**Download Latest Release (NoteBuddy v1.7.4.5 APK)**](https://github.com/mostyyy32/NoteBuddy-Android/releases/latest)
 
 ---
 
-## Highlights (v1.7.4)
+## Highlights (v1.7.4.5)
 
-- **True 144Hz Writing + Adaptive Battery Saver:** Eliminates GPU blur stalls during strokes, hoists JNI stylus calls out of coalesced loops, dynamically boosts to 144Hz while writing/hovering, steps back down when idle, and pauses background timers in the background.
-- **1:1 Pointer-Locked Ink & 400% Zoom Clarity:** Fine spline curve smoothing stays locked right under your Huawei M-Pencil tip and stays razor-sharp when zoomed up to 400%.
-- **New Ballpoint Pen & Graphite Pencil:** Silky Ballpoint Pen in slot 3 + realistic pressure-shaded Graphite Pencil with paper tooth grain in slot 5.
-- **Smart Resume & Half-Page Auto-Add:** Reopens straight to the exact page & scroll line where you stopped, and adds a new page automatically past 50% of the final page.
-- **50% Lower Canvas RAM & Duck Buddy 2.0:** On-demand live overlays, LRU image cache cleanup, 6 illustrated Duck Buddy poses, and 4 movable positions.
+- **Lite Engine & Ultra-Low RAM:** Capped backing bitmaps, viewport-sliced rendering, and aggressive offscreen cache trimming cut Android tablet memory usage dramatically while boosting scroll & page smoothness.
+- **Crisp 400% Zoom Clarity on Android:** Dynamically renders high-DPI viewport slices while zoomed so handwriting stays razor-sharp even at 400% magnification.
+- **Samsung Galaxy Tab & S Pen Optimized:** Supports S Pen side-button click-to-erase, stylus hover palm rejection before nib touchdown, and adaptive 120Hz/144Hz display boosting.
+- **Restored SoftPaint Pen & Instant Pointer Sync:** SoftPaint Pen joins the 6-pen studio with ultra-fast 32-point live ribbon chunking and zero heavy live-pass stalls.
+- **Free-Drag Duck Buddy & Smart Resume:** Drag Duck Study Buddy anywhere on screen and reopen straight to your exact page, scroll line, and zoom.
 - **Built-In Instant Updates:** Open **Updates → Check for Updates** in the sidebar to download and apply official updates inside the app while keeping all your notebooks safe.
 
 ---
 
-## Installation Instructions (Android / Huawei MatePad)
+## Installation Instructions (Android / Samsung Galaxy Tab / Huawei MatePad)
 
-1. Open the [**Latest Release**](https://github.com/mostyyy32/NoteBuddy-Android/releases/latest) page on your tablet/phone and download **`NoteBuddy-v1.7.4.apk`**.
+1. Open the [**Latest Release**](https://github.com/mostyyy32/NoteBuddy-Android/releases/latest) page on your tablet/phone and download **`NoteBuddy-v1.7.4.5.apk`**.
 2. Verify the SHA-256 checksum against [`SHA256SUMS.txt`](./SHA256SUMS.txt) (optional, recommended).
 3. Tap the downloaded `.apk` file. If prompted, allow your browser or Files app to **Install unknown apps**.
 4. Tap **Install** (or **Update** if you already have an earlier NoteBuddy APK installed—your existing notes are preserved).
-5. **Tip for Stylus Users:** NoteBuddy enables **Stylus Only** mode automatically when your Huawei M-Pencil touches the canvas so you can rest your palm comfortably while writing and scroll smoothly with your finger.
+5. **Tip for Stylus Users:** NoteBuddy enables **Stylus Only** mode automatically when your S Pen or M-Pencil touches the canvas so you can rest your palm comfortably while writing and scroll smoothly with your finger.
 
 ---
 
 ## Verify Official Checksum (SHA-256)
 
-To confirm the APK is official and unmodified, check its SHA-256 hash using any file verifier or terminal (`sha256sum NoteBuddy-v1.7.4.apk` / PowerShell `Get-FileHash`):
+To confirm the APK is official and unmodified, check its SHA-256 hash using any file verifier or terminal (`sha256sum NoteBuddy-v1.7.4.5.apk` / PowerShell `Get-FileHash`):
 
-- **`NoteBuddy-v1.7.4.apk`:** `FF8036BC75B15FD69291E076561B32D50BE947F358ACDBA3259FDB6863F28E40`
+- **`NoteBuddy-v1.7.4.5.apk`:** `5A2A548B40E87F816E75E5B7D79801C4C27CCAFFFE10BEF8D557123BF25EE1AA`
 
 ---
 
