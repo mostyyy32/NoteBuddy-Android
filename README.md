@@ -30,7 +30,7 @@
 
 To confirm the APK is official and unmodified, check its SHA-256 hash using any file verifier or terminal (`sha256sum NoteBuddy-v1.7.5.apk` / PowerShell `Get-FileHash`):
 
-- **`NoteBuddy-v1.7.5.apk`:** `480D095BFBAFF6E0A98EB37A443F859690A0A905A03396E9CF763B62E815D8AF`
+- **`NoteBuddy-v1.7.5.apk`:** `6E071615ED57ABCE1EEAE6C4A042738E3933F25F5B7A32AF174FB9406AEF7BE8`
 
 ---
 
